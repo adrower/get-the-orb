@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beat The Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="intro-panel">
+      <p class="eyebrow">Time Based Game</p>
+      <h1>Beat The Clock</h1>
+      <p class="intro">
+        Click the glowing orb as many times as you can before the timer reaches
+        zero. Every hit moves it to a new spot.
+      </p>
+
+      <div class="hud">
+        <article class="stat-card">
+          <span class="stat-label">Time</span>
+          <strong id="time">20</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Score</span>
+          <strong id="score">0</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Best</span>
+          <strong id="best-score">0</strong>
+        </article>
+      </div>
+
+      <div class="controls">
+        <button id="start-btn">Start Game</button>
+        <p id="message">Press start to begin the countdown.</p>
+      </div>
+    </section>
+
+    <section class="arena-panel">
+      <div class="game-board" id="game-board" aria-label="Game board">
+        <button id="target" class="target" aria-label="Target orb" disabled></button>
+      </div>
+      <p class="tip">Tip: faster reactions mean a higher score.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
